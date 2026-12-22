@@ -1,3 +1,0 @@
-C:/Users/konkinds/Documents/GitHub/Calculator-RPN/build/CMakeFiles/TemplateProject.dir
-C:/Users/konkinds/Documents/GitHub/Calculator-RPN/build/CMakeFiles/ALL_BUILD.dir
-C:/Users/konkinds/Documents/GitHub/Calculator-RPN/build/CMakeFiles/ZERO_CHECK.dir
