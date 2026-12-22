@@ -44,11 +44,15 @@ option(PROJECT_ENABLE_EXTERNAL_LIBS
 # ============================================================
 
 set(CMAKE_CXX_STANDARD 26)
-set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(CMAKE_CXX_STANDARD_REQUIRED OFF)
 set(CMAKE_CXX_EXTENSIONS OFF)
 
-# Generate compile_commands.json where supported
-set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
+# Принудительно включаем флаг C++26, если CMake (версии 3.25) его еще не знает
+if(CMAKE_CXX_COMPILER_ID MATCHES "GNU|Clang")
+    add_compile_options(-std=c++26)
+elseif(MSVC)
+    add_compile_options(/std:c++latest)
+endif()
 
 # ============================================================
 # SOURCE FILES
